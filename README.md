@@ -46,3 +46,9 @@ Screenshot halaman:
 ### Anggota Terdaftar Bulan Ini
 
 ![Anggota Bulan Ini](screenshot/anggotaterdaftar.png)
+
+## Author
+
+Nama : Rahmawati Azizah Afriliani
+NIM : 60324025
+Mata Kuliah : Pemrograman Web 2
