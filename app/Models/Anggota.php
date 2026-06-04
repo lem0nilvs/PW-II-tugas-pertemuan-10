@@ -76,4 +76,39 @@ class Anggota extends Model
     {
         return $query->where('jenis_kelamin', $jenisKelamin);
     }
+
+    /**
+     * Accessor status badge.
+     */
+    public function getStatusBadgeAttribute(): string
+    {
+        if ($this->status == 'Aktif') {
+            return '<span class="badge bg-success">Aktif</span>';
+        }
+
+        return '<span class="badge bg-secondary">Nonaktif</span>';
+    }
+
+    /**
+     * Accessor kategori usia.
+     */
+    public function getKategoriUsiaAttribute(): string
+    {
+        if ($this->umur < 20) {
+            return 'Remaja';
+        } elseif ($this->umur >= 20 && $this->umur <= 50) {
+            return 'Dewasa';
+        }
+
+        return 'Senior';
+    }
+
+    /**
+     * Scope anggota terdaftar bulan ini.
+     */
+    public function scopeTerdaftarBulanIni($query)
+    {
+        return $query->whereMonth('tanggal_daftar', now()->month)
+                    ->whereYear('tanggal_daftar', now()->year);
+    }
 }

@@ -1,132 +1,48 @@
-# Perpustakaan Laravel
+# Screenshot Hasil Program
 
-## Deskripsi Project
+## 1. Hasil Migration
 
-Project ini merupakan tugas mata kuliah Pemrograman Web 2 menggunakan framework Laravel.
-Aplikasi dibuat untuk mengelola data anggota perpustakaan dan kategori buku menggunakan konsep MVC (Model View Controller), routing, controller, dan blade template.
-
----
-
-## Fitur Project
-
-### 1. Manajemen Anggota
-
-* Menampilkan daftar anggota perpustakaan
-* Menampilkan detail anggota
-* Status anggota aktif/nonaktif
-* Menggunakan Bootstrap 5
-
-### 2. Manajemen Kategori Buku
-
-* Menampilkan daftar kategori buku
-* Menampilkan detail kategori
-* Menampilkan daftar buku berdasarkan kategori
-* Fitur pencarian kategori
-* Menampilkan stok buku
-
-### 3. tambahan
-
-* Master layout Blade
-* Navbar Bootstrap
-* Named Route
-* Responsive Design
-
----
-
-## Struktur Folder
-
-```bash id="11vthf"
-app/
- └── Http/
-      └── Controllers/
-           └── KategoriController.php
-
-resources/
- └── views/
-      ├── layouts/
-      │     └── app.blade.php
-      ├── anggota/
-      │     ├── index.blade.php
-      │     └── show.blade.php
-      └── kategori/
-            ├── index.blade.php
-            ├── show.blade.php
-            └── search.blade.php
-
-routes/
- └── web.php
+```bash
+php artisan migrate
+php artisan migrate:status
 ```
 
----
-
-## Tampilan Halaman
-
-### 1. Halaman Daftar Anggota
-
-Menampilkan:
-
-* No
-* Kode Anggota
-* Nama
-* Email
-* Status
-* Tombol Detail
-
-![Daftar Anggota](screenshot/daftar_anggota.png)
+![Migration](screenshot/migrationKat.png)
 
 ---
 
-### 2. Halaman Detail Anggota
+## 2. Hasil Seeder
 
-Menampilkan:
+Screenshot proses seeder kategori berhasil dijalankan.
 
-* Kode Anggota
-* Nama Lengkap
-* Email
-* Telepon
-* Alamat
-* Status
+![Seeder](screenshot/seediKat.png)
 
-![Detail Anggota](screenshot/detail_anggota.png)
+### Hasil seeder di Database
+![Seeder](screenshot/tabelKat.png)
 
 ---
 
-### 3. Halaman Daftar Kategori
+## 3. Tampilan Route Testing Accessor & Scope
 
-Menampilkan:
+Screenshot halaman:
 
-* Nama kategori
-* Deskripsi
-* Jumlah buku
-* Tombol detail
+```bash
+/test-accessor-scope
+```
 
-![Kategori](screenshot/daftar_kategori.png)
+### Data Buku
 
----
+![Data Buku](screenshot/acc_databuku.png)
 
-### 4. Halaman Detail Kategori
+### Buku Terbaru dan Stok Menipis
 
-Menampilkan:
+![Scope Buku](screenshot/bukuterbaru.png)
+![Scope Buku](screenshot/bukustok.png)
 
-* Informasi kategori
-* Tabel daftar buku
-* Stok buku
-* Breadcrumb navigation
+### Data Anggota
 
-![Detail Kategori](screenshot/detail_kategori.png)
+![Data Anggota](screenshot/dataanggota.png)
 
----
+### Anggota Terdaftar Bulan Ini
 
-### 5. Halaman Search Kategori
-
-Menampilkan hasil pencarian kategori berdasarkan keyword.
-
-![Search Kategori](screenshot/halaman_search.png)
-
----
-
-## Author
-
-Nama : Rahmawati Azizah Afriliani
-NIM : 60324025
-Mata Kuliah : Pemrograman Web 2
+![Anggota Bulan Ini](screenshot/anggotaterdaftar.png)
